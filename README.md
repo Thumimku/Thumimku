@@ -5,11 +5,11 @@
 
 <h2> About Me </h2>
 
-Self-motivated and ambitious computer science and engineering graduate passionate about architectural aspect of software engineering domain.
+Software engineer passionate about AI engineering, identity and security, and cloud-native architecture. Exploring complex engineering problems, building practical solutions, and sharing insights along the way.
 
 <h2> Currently :computer:</h2>
 
-I am working as senior software engineer @ WSO2. My primary technical domain is ```JAVA```. I am working in Identity and Access management team. Our open source product is [WSO@ Identity Server](https://github.com/wso2/product-is). 
+I am working as associate technical lead  @ Choreo Labs. My primary technical domain is ```JAVA```. I am working in Identity and Access management team. Our open source product is [WSO@ Identity Server](https://github.com/wso2/product-is). 
 
 <h2> Blogs :book: </h2>
 
